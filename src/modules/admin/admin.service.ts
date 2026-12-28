@@ -1,7 +1,10 @@
 import { Inject, Injectable, NotFoundException } from '@nestjs/common';
-import { Prisma } from '@prisma/client';
+import type { Prisma } from '@prisma/client';
 import { PrismaService } from '../../database/prisma/prisma.service.js';
-import { resetCatalogAndSampleData } from '../../database/prisma/seed-database.js';
+import {
+  resetCatalogAndSampleData,
+  toServiceCreateManyInputs,
+} from '../../database/prisma/seed-database.js';
 import { getAdminBootstrap } from '../../database/prisma/store-serializer.js';
 import {
   MailService,
@@ -134,83 +137,69 @@ export class AdminService {
     return { deleted: true, id };
   }
 
+  private async replaceCollection(
+    count: number,
+    replaceFn: (tx: Prisma.TransactionClient) => Promise<void>,
+  ) {
+    await this.prisma.$transaction(replaceFn, {
+      maxWait: 15000,
+      timeout: 45000,
+    });
+    return { saved: true, count };
+  }
+
   async saveJobs(jobs: JobInput[]) {
-    await this.prisma.$transaction(async (tx) => {
+    return this.replaceCollection(jobs.length, async (tx) => {
       await tx.jobOpening.deleteMany();
-      for (const [idx, job] of jobs.entries()) {
-        await tx.jobOpening.create({
-          data: { ...job, highlights: job.highlights, sortOrder: idx },
+      if (jobs.length > 0) {
+        await tx.jobOpening.createMany({
+          data: jobs.map((job, idx) => ({ ...job, sortOrder: idx })),
         });
       }
     });
-    return { saved: true, count: jobs.length };
   }
 
   async saveTeam(team: TeamMemberInput[]) {
-    await this.prisma.$transaction(async (tx) => {
+    return this.replaceCollection(team.length, async (tx) => {
       await tx.teamMember.deleteMany();
-      for (const [idx, member] of team.entries()) {
-        await tx.teamMember.create({ data: { ...member, sortOrder: idx } });
+      if (team.length > 0) {
+        await tx.teamMember.createMany({
+          data: team.map((member, idx) => ({ ...member, sortOrder: idx })),
+        });
       }
     });
-    return { saved: true, count: team.length };
   }
 
   async saveTestimonials(testimonials: TestimonialInput[]) {
-    await this.prisma.$transaction(async (tx) => {
+    return this.replaceCollection(testimonials.length, async (tx) => {
       await tx.testimonial.deleteMany();
-      for (const [idx, item] of testimonials.entries()) {
-        await tx.testimonial.create({ data: { ...item, sortOrder: idx } });
+      if (testimonials.length > 0) {
+        await tx.testimonial.createMany({
+          data: testimonials.map((item, idx) => ({ ...item, sortOrder: idx })),
+        });
       }
     });
-    return { saved: true, count: testimonials.length };
   }
 
   async saveTimeline(timeline: TimelineItemInput[]) {
-    await this.prisma.$transaction(async (tx) => {
+    return this.replaceCollection(timeline.length, async (tx) => {
       await tx.statutoryTimelineItem.deleteMany();
-      for (const [idx, item] of timeline.entries()) {
-        await tx.statutoryTimelineItem.create({
-          data: { ...item, sortOrder: idx },
+      if (timeline.length > 0) {
+        await tx.statutoryTimelineItem.createMany({
+          data: timeline.map((item, idx) => ({ ...item, sortOrder: idx })),
         });
       }
     });
-    return { saved: true, count: timeline.length };
   }
 
   async saveServices(services: ServiceInput[]) {
-    await this.prisma.$transaction(async (tx) => {
+    return this.replaceCollection(services.length, async (tx) => {
       await tx.serviceContent.deleteMany();
-      for (const [idx, svc] of services.entries()) {
-        await tx.serviceContent.create({
-          data: {
-            id: svc.id,
-            slug: svc.slug,
-            title: svc.title,
-            heroHeadline: svc.heroHeadline ?? null,
-            navTitle: svc.navTitle,
-            tagline: svc.tagline,
-            summary: svc.summary,
-            icon: svc.icon,
-            image: svc.image,
-            highlightStat: svc.highlightStat,
-            intro: svc.intro,
-            offerings: svc.offerings as Prisma.InputJsonValue,
-            deliveryProcessTitle: svc.deliveryProcessTitle ?? null,
-            deliveryProcess: svc.deliveryProcess
-              ? (svc.deliveryProcess as Prisma.InputJsonValue)
-              : Prisma.JsonNull,
-            whyChoose: svc.whyChoose as Prisma.InputJsonValue,
-            closing: svc.closing,
-            disclosure: svc.disclosure ?? null,
-            ctaLabel: svc.ctaLabel ?? null,
-            faqs: svc.faqs as Prisma.InputJsonValue,
-            sortOrder: idx,
-          },
-        });
+      const rows = toServiceCreateManyInputs(services);
+      if (rows.length > 0) {
+        await tx.serviceContent.createMany({ data: rows });
       }
     });
-    return { saved: true, count: services.length };
   }
 
   async saveSettings(settings: CompanySettingsInput) {
