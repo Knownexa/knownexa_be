@@ -33,6 +33,18 @@ export function configureApp(app: INestApplication): { port: number } {
   if (expressInstance && typeof expressInstance.disable === 'function') {
     expressInstance.disable('x-powered-by');
   }
+  if (expressInstance && typeof expressInstance.get === 'function') {
+    expressInstance.get('/', (_req, res) => {
+      res.status(200).json({
+        status: 'ok',
+        service: 'knownexa_be',
+        health: '/api/v1/health',
+      });
+    });
+    expressInstance.get('/favicon.ico', (_req, res) => {
+      res.status(204).end();
+    });
+  }
 
   app.use(
     helmet({

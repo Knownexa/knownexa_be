@@ -1,7 +1,7 @@
 import { Body, Controller, Get, Inject, Post, UseGuards } from '@nestjs/common';
 import { ApiBody, ApiOperation, ApiResponse, ApiTags } from '@nestjs/swagger';
-import { Throttle, ThrottlerGuard } from '@nestjs/throttler';
 import { Public } from '../../common/decorators/public.decorator.js';
+import { RateLimitGuard } from '../../common/guards/rate-limit.guard.js';
 import { ZodValidationPipe } from '../../common/pipes/zod-validation.pipe.js';
 import {
   CreateApplicationDto,
@@ -33,8 +33,7 @@ export class PublicController {
 
   @Public()
   @Post('inquiries')
-  @UseGuards(ThrottlerGuard)
-  @Throttle({ default: { limit: 120, ttl: 900_000 } })
+  @UseGuards(RateLimitGuard)
   @ApiOperation({ summary: 'Submit a client consultation inquiry' })
   @ApiBody({ type: CreateInquiryDto })
   @ApiResponse({ status: 201, description: 'Inquiry saved' })
@@ -46,8 +45,7 @@ export class PublicController {
 
   @Public()
   @Post('applications')
-  @UseGuards(ThrottlerGuard)
-  @Throttle({ default: { limit: 120, ttl: 900_000 } })
+  @UseGuards(RateLimitGuard)
   @ApiOperation({ summary: 'Submit a job application' })
   @ApiBody({ type: CreateApplicationDto })
   @ApiResponse({ status: 201, description: 'Application saved' })
