@@ -10,6 +10,28 @@ export interface AdminSeedOptions {
   name?: string;
 }
 
+export interface ServiceContentPayload {
+  id: number;
+  slug: string;
+  title: string;
+  heroHeadline?: string;
+  navTitle: string;
+  tagline: string;
+  summary: string;
+  icon: string;
+  image: string;
+  highlightStat: string;
+  intro: string;
+  offerings: unknown;
+  deliveryProcessTitle?: string;
+  deliveryProcess?: unknown;
+  whyChoose: unknown;
+  closing: string;
+  disclosure?: string;
+  ctaLabel?: string;
+  faqs: unknown;
+}
+
 interface DefaultCatalog {
   companySettings: {
     legalName: string;
@@ -22,27 +44,7 @@ interface DefaultCatalog {
     address: string;
     footerBlurb: string;
   };
-  services: Array<{
-    id: number;
-    slug: string;
-    title: string;
-    heroHeadline?: string;
-    navTitle: string;
-    tagline: string;
-    summary: string;
-    icon: string;
-    image: string;
-    highlightStat: string;
-    intro: string;
-    offerings: unknown;
-    deliveryProcessTitle?: string;
-    deliveryProcess?: unknown;
-    whyChoose: unknown;
-    closing: string;
-    disclosure?: string;
-    ctaLabel?: string;
-    faqs: unknown;
-  }>;
+  services: ServiceContentPayload[];
   jobs: Array<{
     id: number;
     title: string;
@@ -231,92 +233,100 @@ export async function ensureAdminSeeded(
   }
 }
 
+/**
+ * Maps service payloads into ordered Prisma ServiceContent rows for batch inserts.
+ */
+export function toServiceCreateManyInputs(
+  services: ServiceContentPayload[],
+): Prisma.ServiceContentCreateManyInput[] {
+  return services.map((svc, idx) => ({
+    id: svc.id,
+    slug: svc.slug,
+    title: svc.title,
+    heroHeadline: svc.heroHeadline ?? null,
+    navTitle: svc.navTitle,
+    tagline: svc.tagline,
+    summary: svc.summary,
+    icon: svc.icon,
+    image: svc.image,
+    highlightStat: svc.highlightStat,
+    intro: svc.intro,
+    offerings: svc.offerings as Prisma.InputJsonValue,
+    deliveryProcessTitle: svc.deliveryProcessTitle ?? null,
+    deliveryProcess: svc.deliveryProcess
+      ? (svc.deliveryProcess as Prisma.InputJsonValue)
+      : Prisma.JsonNull,
+    whyChoose: svc.whyChoose as Prisma.InputJsonValue,
+    closing: svc.closing,
+    disclosure: svc.disclosure ?? null,
+    ctaLabel: svc.ctaLabel ?? null,
+    faqs: svc.faqs as Prisma.InputJsonValue,
+    sortOrder: idx,
+  }));
+}
+
 export async function resetCatalogAndSampleData(
   prisma: PrismaClient,
   adminOptions?: AdminSeedOptions,
 ): Promise<void> {
   const catalog = loadDefaultCatalog();
 
-  await prisma.$transaction(async (tx) => {
-    await tx.jobApplication.deleteMany();
-    await tx.consultationInquiry.deleteMany();
-    await tx.jobOpening.deleteMany();
-    await tx.teamMember.deleteMany();
-    await tx.testimonial.deleteMany();
-    await tx.statutoryTimelineItem.deleteMany();
-    await tx.serviceContent.deleteMany();
+  await prisma.$transaction(
+    async (tx) => {
+      await tx.jobApplication.deleteMany();
+      await tx.consultationInquiry.deleteMany();
+      await tx.jobOpening.deleteMany();
+      await tx.teamMember.deleteMany();
+      await tx.testimonial.deleteMany();
+      await tx.statutoryTimelineItem.deleteMany();
+      await tx.serviceContent.deleteMany();
 
-    await tx.companySetting.upsert({
-      where: { id: 1 },
-      update: catalog.companySettings,
-      create: { id: 1, ...catalog.companySettings },
-    });
-
-    for (const [idx, svc] of catalog.services.entries()) {
-      await tx.serviceContent.create({
-        data: {
-          id: svc.id,
-          slug: svc.slug,
-          title: svc.title,
-          heroHeadline: svc.heroHeadline ?? null,
-          navTitle: svc.navTitle,
-          tagline: svc.tagline,
-          summary: svc.summary,
-          icon: svc.icon,
-          image: svc.image,
-          highlightStat: svc.highlightStat,
-          intro: svc.intro,
-          offerings: svc.offerings as Prisma.InputJsonValue,
-          deliveryProcessTitle: svc.deliveryProcessTitle ?? null,
-          deliveryProcess: svc.deliveryProcess
-            ? (svc.deliveryProcess as Prisma.InputJsonValue)
-            : Prisma.JsonNull,
-          whyChoose: svc.whyChoose as Prisma.InputJsonValue,
-          closing: svc.closing,
-          disclosure: svc.disclosure ?? null,
-          ctaLabel: svc.ctaLabel ?? null,
-          faqs: svc.faqs as Prisma.InputJsonValue,
-          sortOrder: idx,
-        },
+      await tx.companySetting.upsert({
+        where: { id: 1 },
+        update: catalog.companySettings,
+        create: { id: 1, ...catalog.companySettings },
       });
-    }
 
-    for (const [idx, job] of catalog.jobs.entries()) {
-      await tx.jobOpening.create({
-        data: {
-          id: job.id,
-          title: job.title,
-          location: job.location,
-          salary: job.salary,
-          jobType: job.jobType,
-          department: job.department,
-          highlights: job.highlights,
-          sortOrder: idx,
-        },
-      });
-    }
+      const serviceRows = toServiceCreateManyInputs(catalog.services);
+      if (serviceRows.length > 0) {
+        await tx.serviceContent.createMany({ data: serviceRows });
+      }
 
-    for (const [idx, member] of catalog.team.entries()) {
-      await tx.teamMember.create({
-        data: { ...member, sortOrder: idx },
-      });
-    }
+      if (catalog.jobs.length > 0) {
+        await tx.jobOpening.createMany({
+          data: catalog.jobs.map((job, idx) => ({ ...job, sortOrder: idx })),
+        });
+      }
 
-    for (const [idx, item] of catalog.testimonials.entries()) {
-      await tx.testimonial.create({
-        data: { ...item, sortOrder: idx },
-      });
-    }
+      if (catalog.team.length > 0) {
+        await tx.teamMember.createMany({
+          data: catalog.team.map((member, idx) => ({ ...member, sortOrder: idx })),
+        });
+      }
 
-    for (const [idx, item] of catalog.statutoryTimeline.entries()) {
-      await tx.statutoryTimelineItem.create({
-        data: { ...item, sortOrder: idx },
-      });
-    }
+      if (catalog.testimonials.length > 0) {
+        await tx.testimonial.createMany({
+          data: catalog.testimonials.map((item, idx) => ({
+            ...item,
+            sortOrder: idx,
+          })),
+        });
+      }
 
-    await tx.consultationInquiry.createMany({ data: DEFAULT_INQUIRIES });
-    await tx.jobApplication.createMany({ data: DEFAULT_APPLICATIONS });
-  });
+      if (catalog.statutoryTimeline.length > 0) {
+        await tx.statutoryTimelineItem.createMany({
+          data: catalog.statutoryTimeline.map((item, idx) => ({
+            ...item,
+            sortOrder: idx,
+          })),
+        });
+      }
+
+      await tx.consultationInquiry.createMany({ data: DEFAULT_INQUIRIES });
+      await tx.jobApplication.createMany({ data: DEFAULT_APPLICATIONS });
+    },
+    { maxWait: 15000, timeout: 45000 },
+  );
 
   await ensureAdminSeeded(prisma, adminOptions);
 }
