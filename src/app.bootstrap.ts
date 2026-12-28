@@ -1,9 +1,20 @@
 import { INestApplication, VersioningType } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
-import express, { type Express } from 'express';
-import helmet from 'helmet';
+import express, { type Express, type RequestHandler } from 'express';
+import * as helmetNamespace from 'helmet';
+import type { HelmetOptions } from 'helmet';
 import { HttpExceptionFilter } from './common/filters/http-exception.filter.js';
+
+const helmet = (
+  typeof helmetNamespace === 'function'
+    ? helmetNamespace
+    : (
+        helmetNamespace as unknown as {
+          default: (options?: Readonly<HelmetOptions>) => RequestHandler;
+        }
+      ).default
+) as (options?: Readonly<HelmetOptions>) => RequestHandler;
 
 export function configureApp(app: INestApplication): { port: number } {
   const configService = app.get(ConfigService);
