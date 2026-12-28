@@ -1396,30 +1396,54 @@
   "testimonials": [
     {
       "id": 1,
-      "name": "Praveen Dhankhar",
-      "role": "Head – HR & Admin",
-      "tag": "Staffing Solutions",
+      "name": "Deep Singh",
+      "role": "Founder | OneTax",
+      "tag": "Business Support",
       "rating": 5,
-      "quote": "Thanks to their expert staffing solutions, we have been able to fill key positions with top talent that aligns with our company culture. The recruitment process is smooth and efficient, saving us valuable time and resources."
+      "quote": "Knownexa has demonstrated a professional and client-focused approach to business support services. Their commitment to quality, responsiveness and understanding of business requirements makes them a dependable business partner."
     },
     {
       "id": 2,
-      "name": "Menan",
-      "role": "Manager – Admin",
-      "tag": "Facility Management",
+      "name": "Pradeep Narwal",
+      "role": "Founder | CaronIndecor",
+      "tag": "Workforce Management",
       "rating": 5,
-      "quote": "The facility manpower services have significantly streamlined our operations. The staff provided are reliable, hardworking, and always ready to meet our operational needs."
+      "quote": "Knownexa understands the practical challenges of workforce management and business operations. Their proactive approach, professionalism and commitment to delivering effective solutions are truly appreciable."
     },
     {
       "id": 3,
-      "name": "Mohan",
-      "role": "Manager – CRM",
-      "tag": "Campus Placement",
+      "name": "Md. Sufyan",
+      "role": "Manager – HR | CarDekho",
+      "tag": "HR & Staffing",
       "rating": 5,
-      "quote": "Their campus placement program connected us with some of the brightest young talent. It is a great way to bring in motivated, skilled individuals eager to grow with our organization."
+      "quote": "Knownexa brings a structured and professional approach to workforce and HR management. Their responsiveness, coordination and focus on service delivery make them a reliable partner for HR requirements."
     },
     {
       "id": 4,
+      "name": "Ritesh Kumar",
+      "role": "Manager – HR | Girnar Soft",
+      "tag": "HR & Payroll Solutions",
+      "rating": 5,
+      "quote": "Knownexa's professional approach to HR, payroll and workforce solutions reflects their understanding of organizational requirements. Their attention to detail and commitment to operational efficiency are commendable."
+    },
+    {
+      "id": 5,
+      "name": "Ram Rajak",
+      "role": "Founder & MD | Think10s",
+      "tag": "Business Partnership",
+      "rating": 5,
+      "quote": "Knownexa stands out for its business-oriented approach, professionalism and commitment to building long-term relationships. Their ability to understand evolving business needs and offer practical solutions makes them a valuable business partner."
+    },
+    {
+      "id": 6,
+      "name": "Sunny",
+      "role": "Co-Founder & CPO | MotorPedia",
+      "tag": "Payroll & Compliance",
+      "rating": 5,
+      "quote": "Knownexa has been a dependable partner in workforce management, payroll and statutory compliance. Their professionalism, timely support and proactive approach allow us to focus on our core business operations. We truly appreciate their commitment to service excellence and long-term business relationships."
+    },
+    {
+      "id": 7,
       "name": "Manisha",
       "role": "HR Trainee (Placed Candidate)",
       "tag": "HR Training & Placement",
