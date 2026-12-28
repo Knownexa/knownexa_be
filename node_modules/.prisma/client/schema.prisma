@@ -1,0 +1,160 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AdminRole {
+  SUPER_ADMIN
+  ADMIN
+}
+
+enum InquiryStatus {
+  NEW
+  CONTACTED
+  PROPOSAL_SENT
+  CLOSED
+}
+
+enum ApplicationStatus {
+  NEW
+  SHORTLISTED
+  INTERVIEW
+  HIRED
+  REJECTED
+}
+
+model AdminUser {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  name         String
+  passwordHash String
+  role         AdminRole @default(ADMIN)
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model ConsultationInquiry {
+  id        String        @id
+  name      String
+  company   String        @default("")
+  phone     String
+  email     String        @default("")
+  service   String
+  headcount String        @default("20–99 employees")
+  message   String        @default("")
+  status    InquiryStatus @default(NEW)
+  notes     String        @default("")
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+
+  @@index([status, createdAt])
+}
+
+model JobOpening {
+  id           Int              @id
+  title        String
+  location     String
+  salary       String
+  jobType      String
+  department   String
+  highlights   Json
+  sortOrder    Int              @default(0)
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+  applications JobApplication[]
+}
+
+model JobApplication {
+  id             String            @id
+  jobId          Int?
+  job            JobOpening?       @relation(fields: [jobId], references: [id], onDelete: SetNull)
+  jobTitle       String
+  applicantName  String
+  applicantPhone String
+  applicantEmail String
+  resumeName     String
+  resumeData     String?
+  resumeSize     Int?
+  coverNote      String            @default("")
+  status         ApplicationStatus @default(NEW)
+  createdAt      DateTime          @default(now())
+  updatedAt      DateTime          @updatedAt
+
+  @@index([status, createdAt])
+}
+
+model TeamMember {
+  id         Int      @id
+  name       String
+  role       String
+  department String
+  photo      String
+  sortOrder  Int      @default(0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
+
+model Testimonial {
+  id        Int      @id
+  name      String
+  role      String
+  quote     String
+  rating    Int      @default(5)
+  tag       String
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model StatutoryTimelineItem {
+  id        Int      @id @default(autoincrement())
+  day       String
+  title     String
+  detail    String
+  status    String
+  sortOrder Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ServiceContent {
+  id                   Int      @id
+  slug                 String   @unique
+  title                String
+  heroHeadline         String?
+  navTitle             String
+  tagline              String
+  summary              String
+  icon                 String
+  image                String
+  highlightStat        String
+  intro                String
+  offerings            Json
+  deliveryProcessTitle String?
+  deliveryProcess      Json?
+  whyChoose            Json
+  closing              String
+  disclosure           String?
+  ctaLabel             String?
+  faqs                 Json
+  sortOrder            Int      @default(0)
+  updatedAt            DateTime @updatedAt
+}
+
+model CompanySetting {
+  id                  Int      @id @default(1)
+  legalName           String
+  tagline             String
+  email               String
+  salesPhones         Json
+  whatsapp            String
+  whatsappNumberClean String
+  hours               String
+  address             String
+  footerBlurb         String
+  updatedAt           DateTime @updatedAt
+}

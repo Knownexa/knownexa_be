@@ -1,0 +1,1456 @@
+{
+  "companySettings": {
+    "legalName": "Knownexa Management Pvt. Ltd.",
+    "tagline": "Compliance • Workforce • Growth",
+    "email": "info@knownexa.com",
+    "salesPhones": [
+      "+91 99712 34182",
+      "+91 99712 34183"
+    ],
+    "whatsapp": "+91 99712 34182",
+    "whatsappNumberClean": "919971234182",
+    "hours": "Mon–Sat, 9:30 AM – 6:00 PM IST",
+    "address": "D-15, G1, Ground Floor, Sector-3, Noida, Gautam Budha Nagar, Uttar Pradesh 201301",
+    "footerBlurb": "Empowering organizations with Manpower Outsourcing, Payroll & Statutory Compliance, Factory Compliance, Facility Management, Campus Placement, HR Training, Accounting & Taxation, IT Solutions, and Business Consulting across India."
+  },
+  "services": [
+    {
+      "id": 1,
+      "slug": "staffing-solutions",
+      "title": "Manpower Outsourcing & Staffing",
+      "navTitle": "Manpower Outsourcing & Staffing",
+      "tagline": "Permanent, Contract & Bulk Hiring",
+      "summary": "Recruit, deploy and manage a reliable workforce through flexible staffing and manpower outsourcing solutions.",
+      "icon": "users",
+      "image": "/images/custom/real-staffing.jpg",
+      "highlightStat": "24–72 hr Shortlist",
+      "intro": "Knownexa provides recruitment, manpower deployment and workforce management solutions designed to meet the dynamic requirements of industrial, commercial and corporate organisations.",
+      "offerings": [
+        {
+          "title": "Manpower Outsourcing",
+          "text": "Knownexa helps organisations manage their workforce requirements through flexible manpower outsourcing models. From candidate sourcing and deployment to payroll coordination and statutory compliance, we support the complete outsourced employee lifecycle.",
+          "bullets": [
+            "Skilled, semi-skilled and unskilled manpower",
+            "Industrial workforce deployment",
+            "Blue-collar and white-collar staffing",
+            "Technical and non-technical manpower",
+            "Short-term and long-term deployment",
+            "Project-based workforce",
+            "Workforce replacement support"
+          ]
+        },
+        {
+          "title": "Contract Staffing",
+          "text": "Our contractual staffing solutions help businesses manage fluctuating workforce demands without increasing permanent employment commitments.",
+          "bullets": [
+            "Fixed-term staffing",
+            "Temporary staffing",
+            "Seasonal manpower",
+            "Project-specific staffing",
+            "Third-party payroll employment",
+            "Contract employee administration"
+          ]
+        },
+        {
+          "title": "Permanent Recruitment",
+          "text": "We assist organisations in identifying suitable professionals through structured sourcing, screening and recruitment processes.",
+          "bullets": [
+            "Entry-level recruitment",
+            "Middle management recruitment",
+            "Senior management hiring",
+            "Technical recruitment",
+            "Executive search",
+            "Specialist recruitment",
+            "Bulk hiring"
+          ]
+        },
+        {
+          "title": "Industrial Workforce Solutions",
+          "text": "We provide workforce solutions aligned with manufacturing and industrial operational requirements.",
+          "tableRows": [
+            {
+              "department": "Production",
+              "roles": "Managers, supervisors, operators, helpers"
+            },
+            {
+              "department": "Quality",
+              "roles": "Quality engineers, inspectors, quality in-charges"
+            },
+            {
+              "department": "Maintenance",
+              "roles": "Electricians, fitters, technicians"
+            },
+            {
+              "department": "Dispatch",
+              "roles": "Dispatch in-charges, coordinators"
+            },
+            {
+              "department": "Warehouse",
+              "roles": "Storekeepers, loaders, inventory executives"
+            },
+            {
+              "department": "Engineering",
+              "roles": "Mechanical, electrical and production engineers"
+            },
+            {
+              "department": "Administration",
+              "roles": "HR, accounts and administrative personnel"
+            }
+          ]
+        },
+        {
+          "title": "Corporate Staffing",
+          "text": "Dedicated corporate talent hiring across essential operational, customer, technical, and leadership functions.",
+          "bullets": [
+            "HR & Administration",
+            "Accounting & Finance",
+            "Sales & Marketing",
+            "Customer Service",
+            "Telesales",
+            "Back Office Operations",
+            "IT Professionals",
+            "Management Professionals"
+          ]
+        },
+        {
+          "title": "Recruitment Process Outsourcing (RPO)",
+          "text": "Knownexa supports organisations in managing selected or complete recruitment functions through a structured outsourcing model.",
+          "bullets": [
+            "Recruitment planning",
+            "Candidate sourcing",
+            "Screening and assessment",
+            "Interview coordination",
+            "Offer management",
+            "Joining coordination",
+            "Recruitment MIS"
+          ]
+        },
+        {
+          "title": "Workforce Management",
+          "text": "End-to-end workforce administration covering onboarding, documentation, compliance, and employee lifecycle tracking.",
+          "bullets": [
+            "Employee onboarding",
+            "Employment documentation",
+            "Attendance management",
+            "Payroll coordination",
+            "Statutory compliance",
+            "Employee grievance coordination",
+            "Exit formalities",
+            "Workforce MIS"
+          ]
+        }
+      ],
+      "deliveryProcess": [
+        "Manpower Requirement Assessment",
+        "Candidate Sourcing & Screening",
+        "Interview & Selection",
+        "Documentation & Verification",
+        "Employee Onboarding & Deployment",
+        "Payroll & Compliance Management",
+        "Ongoing Workforce Support"
+      ],
+      "whyChoose": [
+        {
+          "title": "Qualified & Vetted Candidates",
+          "text": "Structured multi-stage screening ensures only reliable, verified talent reaches your team."
+        },
+        {
+          "title": "Contract & Permanent Flexibility",
+          "text": "Scale effortlessly with short-term project teams, contract staffing, or permanent full-time placements."
+        },
+        {
+          "title": "Cross-Industry Reach",
+          "text": "Deep talent networks covering white-collar corporate roles as well as blue-collar industrial workforces."
+        },
+        {
+          "title": "Speed Without Compromise",
+          "text": "Rapid shortlisting within 24–72 hours for standard roles without sacrificing candidate quality."
+        }
+      ],
+      "closing": "Share your manpower count, skill categories, and target locations to get started quickly.",
+      "ctaLabel": "Submit Your Manpower Requirement",
+      "faqs": [
+        {
+          "q": "Do you provide manpower on Knownexa's payroll?",
+          "a": "Yes, third-party payroll staffing and manpower deployment can be provided under agreed contractual arrangements."
+        },
+        {
+          "q": "Can we hire manpower for short-term projects?",
+          "a": "Flexible staffing models can be structured according to project duration and workforce requirements."
+        },
+        {
+          "q": "Do you manage deployed employee compliance?",
+          "a": "Applicable payroll and statutory obligations are managed according to the agreed employment and service arrangement."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "payroll-management",
+      "title": "Payroll & Statutory Compliance",
+      "heroHeadline": "Accurate Payroll. Reliable Compliance. Complete Confidence.",
+      "navTitle": "Payroll & Statutory Compliance",
+      "tagline": "Payroll & Statutory Compliance",
+      "summary": "Simplify payroll administration and strengthen statutory compliance through accurate processing and structured documentation.",
+      "icon": "rupee",
+      "image": "/images/custom/real-payroll.jpg",
+      "highlightStat": "100% On-Time Filings",
+      "intro": "Knownexa simplifies payroll administration and employment-related statutory compliance through structured processes, accurate calculations and systematic documentation.",
+      "offerings": [
+        {
+          "title": "Payroll Outsourcing",
+          "text": "Our payroll outsourcing services support businesses in managing monthly employee compensation and payroll administration.",
+          "spanFull": true,
+          "bullets": [
+            "Monthly payroll processing",
+            "Gross-to-net salary calculation",
+            "Salary structure designing",
+            "Attendance and leave integration",
+            "Overtime calculation",
+            "Incentives and reimbursements",
+            "Salary slips",
+            "Salary disbursement statements",
+            "Full & final settlement",
+            "Payroll MIS"
+          ]
+        },
+        {
+          "title": "Provident Fund (EPF) Compliance",
+          "text": "End-to-end EPFO establishment, member UAN onboarding, monthly ECR filings, and reconciliation support.",
+          "bullets": [
+            "Establishment registration assistance",
+            "Employee UAN registration support",
+            "Employee KYC coordination",
+            "Monthly ECR preparation",
+            "Contribution calculation",
+            "Challan generation",
+            "Employee joining and exit updates",
+            "PF transfer and claim assistance",
+            "PF reconciliation",
+            "Notice response coordination"
+          ]
+        },
+        {
+          "title": "ESIC Compliance",
+          "text": "Comprehensive Employee State Insurance registrations, monthly contribution filings, and statutory records.",
+          "bullets": [
+            "Employer registration assistance",
+            "Employee registration",
+            "Contribution calculation",
+            "Monthly contribution processing",
+            "Challan preparation",
+            "Employee eligibility assessment",
+            "Employee record maintenance",
+            "ESIC documentation support"
+          ]
+        },
+        {
+          "title": "Labour Welfare Fund & Professional Tax",
+          "text": "Support for applicable state-specific statutory contributions and registrations.",
+          "bullets": [
+            "Applicability assessment",
+            "Registration assistance",
+            "Contribution calculation",
+            "Return filing support",
+            "Payment coordination",
+            "Statutory record maintenance"
+          ]
+        },
+        {
+          "title": "Bonus, Gratuity & Employee Benefits",
+          "text": "Structured computation and statutory benefit documentation across employee tenure and settlements.",
+          "bullets": [
+            "Eligibility assessment",
+            "Statutory bonus calculation",
+            "Gratuity calculation",
+            "Maternity benefit documentation",
+            "Employee benefit records",
+            "Settlement calculation support"
+          ]
+        },
+        {
+          "title": "Payroll Audit & Reconciliation",
+          "text": "Independent verification of salary registers, statutory deductions, and contribution reconciliations.",
+          "bullets": [
+            "Salary register verification",
+            "Payroll accuracy assessment",
+            "Statutory deduction verification",
+            "Contribution reconciliation",
+            "Payroll documentation review",
+            "Compliance gap identification",
+            "Corrective action recommendations"
+          ]
+        },
+        {
+          "title": "HR & Payroll Documentation",
+          "text": "Standardised employment letters, attendance registers, salary records, and settlement documentation.",
+          "bullets": [
+            "Appointment letters",
+            "Employee master records",
+            "Salary revision letters",
+            "Attendance registers",
+            "Leave records",
+            "Salary registers",
+            "Relieving and experience letters",
+            "Full & final settlement statements"
+          ]
+        }
+      ],
+      "deliveryProcessTitle": "Monthly Payroll Process",
+      "deliveryProcess": [
+        "Attendance & Payroll Inputs",
+        "Salary Processing",
+        "Statutory Calculations",
+        "Payroll Verification & Approval",
+        "Salary Statements & Payslips",
+        "Challans, Returns & Reconciliation"
+      ],
+      "whyChoose": [
+        {
+          "title": "Penalty-Free Statutory Accuracy",
+          "text": "Strict multi-level verification before every payroll run and statutory return submission."
+        },
+        {
+          "title": "Scalable Multi-State Architecture",
+          "text": "Built to support startups, growing MSMEs, and multi-location enterprises across Indian states."
+        },
+        {
+          "title": "Strict Data Confidentiality",
+          "text": "Encrypted, access-controlled handling of sensitive compensation and employee PII."
+        },
+        {
+          "title": "Frees Up Internal HR",
+          "text": "Let your internal HR team focus on culture and talent growth while we run the numbers and filings."
+        }
+      ],
+      "closing": "Simplify your monthly payroll cycle and stay 100% compliant with zero missed deadlines.",
+      "ctaLabel": "Request a Payroll Outsourcing Proposal",
+      "faqs": [
+        {
+          "q": "Can we outsource payroll without outsourcing employees?",
+          "a": "Yes. Payroll processing can be engaged as an independent service."
+        },
+        {
+          "q": "Do you provide monthly statutory reports?",
+          "a": "Monthly payroll statements, statutory contribution reports and applicable compliance records can be provided as per the agreed scope."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "factory-compliance-labour-law",
+      "title": "Factory & Labour Law Compliance",
+      "heroHeadline": "Strengthening Compliance. Protecting Business Continuity.",
+      "navTitle": "Factory & Labour Law Compliance",
+      "tagline": "Licences, Registers & Inspection Readiness",
+      "summary": "Navigate complex regulatory requirements with professional licensing, compliance management and audit support.",
+      "icon": "scale",
+      "image": "/images/custom/real-factory.jpg",
+      "highlightStat": "Audit-Ready 365 Days",
+      "intro": "Knownexa provides professional compliance management support to factories, industrial units, contractors and commercial establishments, helping businesses maintain structured regulatory documentation and inspection preparedness.",
+      "offerings": [
+        {
+          "title": "Factory Registration & Licensing",
+          "text": "Complete factory registration, licensing, plan approval coordination, and occupier documentation support.",
+          "spanFull": true,
+          "bullets": [
+            "Factory registration assistance",
+            "Factory licence application",
+            "Licence renewal and amendment",
+            "Factory plan approval coordination",
+            "Occupier and manager documentation",
+            "Statutory application preparation",
+            "Departmental coordination"
+          ]
+        },
+        {
+          "title": "Labour Licence & Establishment Compliance",
+          "text": "Principal employer, contractor labour licensing, and Shops & Establishments registration across operating states.",
+          "bullets": [
+            "Principal employer registration assistance",
+            "Contractor labour licensing",
+            "Shops & Establishments registration",
+            "Licence renewal support",
+            "Contractor documentation",
+            "Applicable labour registrations",
+            "Inter-state workforce compliance support"
+          ]
+        },
+        {
+          "title": "Statutory Registers & Returns",
+          "text": "We assist organisations in preparing and maintaining statutory records under applicable legislation.",
+          "bullets": [
+            "Attendance and muster rolls",
+            "Wage registers",
+            "Overtime registers",
+            "Leave records",
+            "Employee registers",
+            "Contractor records",
+            "Accident documentation",
+            "Applicable annual and periodic returns"
+          ]
+        },
+        {
+          "title": "Labour Law Compliance Audit",
+          "text": "Our compliance assessment identifies potential regulatory gaps and documentation deficiencies.",
+          "bullets": [
+            "Registration and licence verification",
+            "Statutory records assessment",
+            "Wage compliance review",
+            "Working hours and overtime review",
+            "Contractor compliance assessment",
+            "Social security compliance review",
+            "Gap analysis report",
+            "Corrective action plan"
+          ]
+        },
+        {
+          "title": "Inspection & Notice Management",
+          "text": "Structured inspection preparation, departmental coordination, and statutory notice response assistance.",
+          "bullets": [
+            "Pre-inspection compliance assessment",
+            "Documentation preparation",
+            "Inspection coordination",
+            "Notice review",
+            "Response documentation assistance",
+            "Corrective action monitoring"
+          ]
+        },
+        {
+          "title": "POSH Compliance",
+          "text": "Comprehensive implementation support for the prevention of sexual harassment at the workplace.",
+          "bullets": [
+            "POSH applicability assessment",
+            "POSH policy development",
+            "Internal Committee constitution support",
+            "External member coordination",
+            "Employee awareness sessions",
+            "Internal Committee training",
+            "Complaint-handling framework",
+            "Annual report assistance",
+            "Confidential documentation procedures"
+          ]
+        },
+        {
+          "title": "Health, Safety & Welfare Compliance",
+          "text": "Workplace safety documentation, welfare records, SOPs, and safety audit coordination.",
+          "bullets": [
+            "Safety documentation",
+            "Workplace welfare records",
+            "Safety policy and SOP support",
+            "Accident reporting documentation",
+            "First aid arrangements review",
+            "Fire safety documentation coordination",
+            "Employee safety awareness",
+            "Safety audit coordination"
+          ]
+        }
+      ],
+      "deliveryProcessTitle": "Annual Compliance Management (AMC)",
+      "deliveryProcess": [
+        "Initial Assessment — Review existing compliance status and documentation.",
+        "Compliance Setup — Establish required registers, records and processes.",
+        "Monthly Monitoring — Track statutory obligations and compliance deadlines.",
+        "Periodic Review — Identify gaps and monitor corrective actions.",
+        "Inspection Support — Maintain inspection-ready documentation.",
+        "Management Reporting — Provide structured compliance status reports."
+      ],
+      "whyChoose": [
+        {
+          "title": "Seasoned Compliance Specialists",
+          "text": "Practical mastery of central labour codes and state-specific industrial regulations."
+        },
+        {
+          "title": "Inspection Handling Confidence",
+          "text": "On-ground guidance and representation during government inspections and vendor audits."
+        },
+        {
+          "title": "Single Point Accountability",
+          "text": "From initial licences to monthly registers and annual returns — zero gaps between vendors."
+        },
+        {
+          "title": "Confidential & Dependable",
+          "text": "Discreet, structured handling of sensitive plant compliance and legal filings."
+        }
+      ],
+      "closing": "Protect your manufacturing operations from regulatory notices and penalties with proactive factory compliance.",
+      "faqs": [
+        {
+          "q": "What does your factory licence support cover?",
+          "a": "We manage new factory licence applications, annual renewals, capacity/manpower amendments, and factory map approvals under state rules."
+        },
+        {
+          "q": "Which statutory registers do you maintain?",
+          "a": "We prepare and maintain attendance, muster roll, wage, overtime, deduction, accident, and contractor registers required by labour authorities."
+        },
+        {
+          "q": "Do you support our team during live government inspections?",
+          "a": "Yes. Our specialists assist with pre-inspection readiness and provide representation during Factory, Labour, EPFO, ESIC, and Fire inspections."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "facility-management",
+      "title": "Facility Management",
+      "heroHeadline": "Efficient Facilities. Better Workplaces.",
+      "navTitle": "Facility Management",
+      "tagline": "Managed Housekeeping, Security & Maintenance",
+      "summary": "Maintain efficient, clean and productive workplaces through integrated facility and operational support services.",
+      "icon": "building",
+      "image": "/images/custom/real-facility.jpg",
+      "highlightStat": "24/7 Supervised Support",
+      "intro": "Knownexa provides integrated facility management solutions combining trained manpower, equipment, structured operating procedures and professional supervision to support efficient workplace operations.",
+      "offerings": [
+        {
+          "title": "Soft Facility Management",
+          "text": "Daily workplace hygiene, corporate and industrial housekeeping, waste handling, and premise upkeep.",
+          "bullets": [
+            "Corporate housekeeping",
+            "Industrial housekeeping",
+            "Office support services",
+            "Washroom hygiene management",
+            "Common area maintenance",
+            "Waste management support",
+            "Pest control coordination"
+          ]
+        },
+        {
+          "title": "Mechanised & Industrial Cleaning",
+          "text": "Professional cleaning solutions for industrial and commercial environments.",
+          "bullets": [
+            "Mechanised floor cleaning",
+            "Industrial floor maintenance",
+            "Warehouse cleaning",
+            "Production area cleaning",
+            "Deep cleaning",
+            "Carpet and upholstery cleaning",
+            "Glass cleaning",
+            "High-pressure cleaning"
+          ]
+        },
+        {
+          "title": "Technical Facility Management",
+          "text": "Preventive utility upkeep, electrical, plumbing, and HVAC maintenance coordination by trained technicians.",
+          "bullets": [
+            "Electrical maintenance support",
+            "Plumbing maintenance support",
+            "HVAC maintenance coordination",
+            "Technical manpower",
+            "Building maintenance",
+            "Utility management support",
+            "Preventive maintenance coordination"
+          ]
+        },
+        {
+          "title": "Integrated Facility Management",
+          "text": "We bring multiple facility functions together through a coordinated service delivery framework.",
+          "bullets": [
+            "Site mobilisation",
+            "Manpower deployment",
+            "Site supervision",
+            "Equipment management",
+            "Consumables management",
+            "Vendor coordination",
+            "Service quality monitoring",
+            "Facility reporting"
+          ]
+        },
+        {
+          "title": "Cleaning Equipment & Consumables Management",
+          "text": "Structured equipment planning, machine upkeep, chemical supply, and site consumables inventory control.",
+          "bullets": [
+            "Equipment requirement assessment",
+            "Cleaning machines coordination",
+            "Cleaning chemical management",
+            "Consumables planning",
+            "Equipment maintenance coordination",
+            "Inventory monitoring"
+          ]
+        },
+        {
+          "title": "Facility Audit & Quality Management",
+          "text": "Site inspections, SOP implementation, productivity tracking, and continuous SLA monitoring.",
+          "bullets": [
+            "Site assessment",
+            "Cleaning quality inspection",
+            "Manpower productivity review",
+            "Equipment utilisation assessment",
+            "SOP implementation",
+            "Service-level monitoring",
+            "Corrective action reporting"
+          ]
+        },
+        {
+          "title": "Facility Management Engagement Models",
+          "text": "Flexible deployment structures designed to match your site size, supervision needs, and operational model.",
+          "spanFull": true,
+          "tableHeaders": [
+            "Model",
+            "Service Scope"
+          ],
+          "tableRows": [
+            {
+              "department": "Manpower Based",
+              "roles": "Trained facility manpower deployment"
+            },
+            {
+              "department": "Managed Services",
+              "roles": "Manpower, supervision and service monitoring"
+            },
+            {
+              "department": "Integrated Services",
+              "roles": "Manpower, equipment, consumables and management as agreed"
+            },
+            {
+              "department": "Project Based",
+              "roles": "Deep cleaning and specific facility assignments"
+            }
+          ]
+        }
+      ],
+      "whyChoose": [
+        {
+          "title": "Tailored Site Deployments",
+          "text": "Custom shift plans and checklists designed for offices, factories, clinics, or retail outlets."
+        },
+        {
+          "title": "100% Compliant Manpower",
+          "text": "All housekeeping and security personnel receive timely wages, PF, and ESIC coverage."
+        },
+        {
+          "title": "Cost-Effective Operations",
+          "text": "Optimized resource allocation that improves facility upkeep while controlling overhead."
+        },
+        {
+          "title": "Round-the-Clock Support",
+          "text": "Responsive supervision and replacement assurance for uninterrupted site operations."
+        }
+      ],
+      "closing": "Keep your premises spotless, safe, and audit-ready with supervised facility teams.",
+      "ctaLabel": "Request a Site Assessment",
+      "faqs": [
+        {
+          "q": "What functions are included under Facility Management?",
+          "a": "Housekeeping, security guards, electrical & plumbing technicians, pantry staff, pest control coordination, and general premises upkeep."
+        },
+        {
+          "q": "Do you provide 24/7 facility coverage?",
+          "a": "Yes, we support multi-shift and 24/7 facility operations with dedicated supervisors and rapid backup replacements."
+        },
+        {
+          "q": "Are deployed facility workers covered under PF & ESIC?",
+          "a": "Yes. Every worker deployed by Knownexa is 100% statutorily compliant with documented PF, ESIC, and minimum wage adherence."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "campus-placement",
+      "title": "Campus Recruitment & Placement",
+      "heroHeadline": "Connecting Education With Employment.",
+      "navTitle": "Campus Recruitment & Placement",
+      "tagline": "University Partnerships & Fresher Hiring",
+      "summary": "Connect educational institutions, employers and emerging professionals through structured placement initiatives.",
+      "icon": "cap",
+      "image": "/images/custom/real-campus.jpg",
+      "highlightStat": "College-to-Corporate Bridge",
+      "intro": "Knownexa creates a collaborative platform connecting employers, educational institutions and aspiring professionals through structured recruitment, placement and employability development initiatives.",
+      "offerings": [
+        {
+          "title": "Campus Hiring for Employers",
+          "text": "Structured campus talent hiring across graduate, engineering, ITI, diploma, management, and internship pipelines.",
+          "spanFull": true,
+          "bullets": [
+            "Graduate recruitment",
+            "Engineering recruitment",
+            "ITI and diploma hiring",
+            "Management graduate hiring",
+            "Bulk fresher recruitment",
+            "Internship hiring",
+            "Campus interview coordination"
+          ]
+        },
+        {
+          "title": "College & University Partnerships",
+          "text": "Long-term industry-academia collaborations enabling placement drives, corporate interactions, and awareness sessions.",
+          "bullets": [
+            "Industry-academia collaboration",
+            "Campus placement coordination",
+            "Employer engagement",
+            "Corporate interaction programmes",
+            "Placement drives",
+            "Industry awareness sessions"
+          ]
+        },
+        {
+          "title": "Student Employability Development",
+          "text": "Practical readiness workshops sharpening resumes, communication, aptitude, group discussions, and interview performance.",
+          "bullets": [
+            "Resume preparation",
+            "Interview skills",
+            "Communication skills",
+            "Professional grooming",
+            "Aptitude preparation",
+            "Group discussion preparation",
+            "Workplace readiness"
+          ]
+        },
+        {
+          "title": "Internship & Apprenticeship Support",
+          "text": "Guided industry exposure, apprenticeship programmes, candidate screening, and institution coordination.",
+          "bullets": [
+            "Internship opportunity coordination",
+            "Industry exposure programmes",
+            "Apprenticeship coordination",
+            "Student screening",
+            "Employer-institution coordination"
+          ]
+        },
+        {
+          "title": "Job Fairs & Recruitment Drives",
+          "text": "Large-scale recruitment event planning, candidate registration, interview scheduling, and selection reporting.",
+          "bullets": [
+            "Recruitment event planning",
+            "Employer coordination",
+            "Candidate registration",
+            "Interview scheduling",
+            "Selection coordination",
+            "Recruitment reporting"
+          ]
+        }
+      ],
+      "whyChoose": [
+        {
+          "title": "Strong Corporate & Campus Network",
+          "text": "Active collaborations across universities, management institutes, and hiring enterprises."
+        },
+        {
+          "title": "Pre-Screened Fresher Pools",
+          "text": "Employers meet candidates pre-assessed on communication, role fit, and readiness."
+        },
+        {
+          "title": "End-to-End Drive Logistics",
+          "text": "From scheduling and assessment coordination to offer rollout tracking."
+        },
+        {
+          "title": "Personalized Student Guidance",
+          "text": "Targeted counseling that aligns student strengths with sustainable career tracks."
+        }
+      ],
+      "closing": "Partner with Knownexa to build high-impact campus placement drives and fresher talent pipelines.",
+      "faqs": [
+        {
+          "q": "Which institutions can partner with Knownexa?",
+          "a": "Engineering colleges, management institutes, degree universities, and vocational training centers across India."
+        },
+        {
+          "q": "Do you conduct pre-placement training for students?",
+          "a": "Yes, we deliver aptitude, communication, resume building, and mock interview workshops prior to corporate drives."
+        },
+        {
+          "q": "What sectors recruit through your campus drives?",
+          "a": "IT & tech, manufacturing, BFSI, healthcare, retail, and corporate sales/HR functions."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "hr-practical-training",
+      "title": "HR Training & Development",
+      "heroHeadline": "Developing Talent. Transforming Performance.",
+      "navTitle": "HR Training & Development",
+      "tagline": "Hands-On HR Mastery & Policy Advisory",
+      "summary": "Enhance employee capabilities, leadership effectiveness and organisational performance through practical learning solutions.",
+      "icon": "book",
+      "image": "/images/custom/real-training.jpg",
+      "highlightStat": "6 Training Tracks",
+      "intro": "Knownexa delivers practical learning and professional development solutions designed to improve employee competencies, strengthen leadership and build productive organisational cultures.",
+      "offerings": [
+        {
+          "title": "Corporate Training",
+          "text": "Practical induction, communication, workplace behaviour, and team productivity programmes.",
+          "bullets": [
+            "Employee induction",
+            "Workplace communication",
+            "Professional behaviour",
+            "Team building",
+            "Time management",
+            "Customer service",
+            "Workplace productivity"
+          ]
+        },
+        {
+          "title": "HR Professional Training",
+          "text": "Hands-on operational mastery across recruitment, payroll, EPF/ESIC compliance, labour records, and HR MIS.",
+          "bullets": [
+            "Practical HR operations",
+            "Recruitment management",
+            "Payroll processing",
+            "EPF and ESIC compliance",
+            "Labour law documentation",
+            "Employee relations",
+            "HR MIS and reporting"
+          ]
+        },
+        {
+          "title": "Leadership & Management Development",
+          "text": "Strengthen managerial decision-making, team leadership, conflict resolution, and performance coaching.",
+          "bullets": [
+            "Leadership effectiveness",
+            "Team management",
+            "Decision-making",
+            "Conflict management",
+            "Performance management",
+            "Supervisor development",
+            "Managerial communication"
+          ]
+        },
+        {
+          "title": "Statutory & Workplace Compliance Training",
+          "text": "POSH awareness, Internal Committee orientation, labour law awareness, and ethical workplace practices.",
+          "bullets": [
+            "POSH awareness",
+            "Internal Committee training",
+            "Labour law awareness",
+            "Workplace ethics",
+            "Employee responsibilities",
+            "Compliance documentation"
+          ]
+        },
+        {
+          "title": "Industrial Safety Training",
+          "text": "Practical workplace safety, fire safety, first aid, PPE usage, and emergency preparedness sessions.",
+          "bullets": [
+            "Workplace safety awareness",
+            "Fire safety training coordination",
+            "First aid training coordination",
+            "Emergency preparedness",
+            "Personal protective equipment awareness",
+            "Workplace hazard awareness"
+          ]
+        },
+        {
+          "title": "Customised Learning Programmes",
+          "text": "Organisation-specific learning modules delivered via workshops, seminars, on-site, and online sessions.",
+          "bullets": [
+            "Training needs assessment",
+            "Organisation-specific training modules",
+            "On-site training",
+            "Online training",
+            "Workshops and seminars",
+            "Learning effectiveness assessment"
+          ]
+        }
+      ],
+      "deliveryProcessTitle": "Training Methodology",
+      "deliveryProcess": [
+        "Assessment",
+        "Programme Design",
+        "Training Delivery",
+        "Evaluation",
+        "Feedback"
+      ],
+      "whyChoose": [
+        {
+          "title": "100% Practical Curriculum",
+          "text": "Real challans, real salary sheets, real policy templates — zero dry theory."
+        },
+        {
+          "title": "Practitioner Trainers",
+          "text": "Learn directly from active HR & compliance leaders managing live corporate accounts."
+        },
+        {
+          "title": "Interactive Case Studies",
+          "text": "Role-plays, compliance simulations, and real audit scenarios for immediate workplace readiness."
+        },
+        {
+          "title": "Online, Offline & Corporate Batches",
+          "text": "Flexible weekday/weekend schedules plus custom corporate upskilling workshops."
+        }
+      ],
+      "closing": "Upskill your workforce or launch a confident HR career with practical, industry-tested training.",
+      "ctaLabel": "Request a Corporate Training Programme",
+      "faqs": [
+        {
+          "q": "Who is the HR Practical Training program designed for?",
+          "a": "HR graduates, MBA/PGDM students, working HR executives seeking compliance depth, and career switchers."
+        },
+        {
+          "q": "Do participants receive certification and placement support?",
+          "a": "Yes, learners earn a job-oriented completion certificate along with resume review and placement assistance."
+        },
+        {
+          "q": "Are online and offline modes both available?",
+          "a": "Yes, we conduct both classroom and live online sessions with flexible weekday and weekend batches."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "accounting-taxation-advisory",
+      "title": "Accounting, Taxation & Financial Advisory",
+      "heroHeadline": "Financial Clarity. Stronger Business Foundations.",
+      "navTitle": "Accounting, Taxation & Financial Advisory",
+      "tagline": "Bookkeeping, GST, TDS & Financial Compliance",
+      "summary": "Strengthen financial management through structured accounting, taxation, reporting and business financial advisory support.",
+      "icon": "calculator",
+      "image": "/images/custom/real-hero-knowledge.jpg",
+      "highlightStat": "100% Audit-Ready Books",
+      "intro": "Knownexa supports businesses in managing accounting operations, taxation requirements, financial reporting and financial planning through structured professional services.",
+      "offerings": [
+        {
+          "title": "Accounting & Bookkeeping",
+          "text": "Structured day-to-day accounting, ledger upkeep, reconciliations, and monthly closing support.",
+          "spanFull": true,
+          "bullets": [
+            "Day-to-day accounting",
+            "Purchase and sales accounting",
+            "Ledger management",
+            "Accounts payable",
+            "Accounts receivable",
+            "Bank reconciliation",
+            "Expense accounting",
+            "Monthly accounts closing",
+            "Financial statement preparation support"
+          ]
+        },
+        {
+          "title": "GST Compliance",
+          "text": "GST registration, return filings, ITC reconciliation, e-invoicing, and notice coordination.",
+          "bullets": [
+            "GST registration assistance",
+            "GST return filing support",
+            "GST reconciliation",
+            "Input tax credit reconciliation",
+            "E-invoicing support",
+            "E-way bill process support",
+            "GST documentation",
+            "GST notice coordination"
+          ]
+        },
+        {
+          "title": "Direct Taxation",
+          "text": "Income tax, corporate taxation, TDS/TCS compliance, advance tax calculation, and notice coordination.",
+          "bullets": [
+            "Income tax return assistance",
+            "Corporate taxation support",
+            "TDS and TCS compliance",
+            "Advance tax calculation support",
+            "Tax planning assistance",
+            "Tax reconciliation",
+            "Tax notice coordination"
+          ]
+        },
+        {
+          "title": "Financial Planning & Advisory",
+          "text": "Budgets, forecasting, cash flow planning, working capital assessment, and profitability analysis.",
+          "bullets": [
+            "Budget preparation",
+            "Financial forecasting",
+            "Cash flow planning",
+            "Working capital assessment",
+            "Cost analysis",
+            "Profitability assessment",
+            "Business financial planning",
+            "Financial feasibility assessment"
+          ]
+        },
+        {
+          "title": "Business Registration & Corporate Compliance",
+          "text": "Entity incorporation assistance across Pvt. Ltd., LLP, Partnership, MSME/Udyam, Startup, and ROC filings.",
+          "bullets": [
+            "Private Limited Company registration assistance",
+            "LLP registration assistance",
+            "Partnership registration support",
+            "MSME/Udyam registration",
+            "Startup registration assistance",
+            "ROC compliance coordination",
+            "Corporate documentation"
+          ]
+        },
+        {
+          "title": "Audit & Assurance Coordination",
+          "text": "Structured coordination for statutory, internal, and tax audits alongside documentation preparedness.",
+          "bullets": [
+            "Statutory audit coordination",
+            "Internal audit support",
+            "Tax audit coordination",
+            "Accounting records review",
+            "Financial documentation assessment",
+            "Audit preparedness"
+          ]
+        },
+        {
+          "title": "Virtual Finance & CFO Support",
+          "text": "Subject to professional expertise and agreed engagement scope:",
+          "bullets": [
+            "Management financial reporting",
+            "Financial performance monitoring",
+            "Budget versus actual analysis",
+            "Cash flow monitoring",
+            "Financial control framework",
+            "Management decision support",
+            "Financial process improvement"
+          ]
+        }
+      ],
+      "deliveryProcessTitle": "Business Benefits",
+      "deliveryProcess": [
+        "Structured financial records",
+        "Improved cash flow visibility",
+        "Better financial control",
+        "Timely regulatory processing",
+        "Improved management reporting",
+        "Informed business decisions"
+      ],
+      "whyChoose": [
+        {
+          "title": "Integrated With Your Payroll Desk",
+          "text": "Zero mismatch between monthly salary registers, TDS challans, and accounting books."
+        },
+        {
+          "title": "Zero-Penalty Compliance Calendar",
+          "text": "Proactive tax and GST deadline tracking so late fees and notices never disrupt operations."
+        },
+        {
+          "title": "Decision-Ready Financial MIS",
+          "text": "Clear monthly cash-flow, unit-economics, and cost-center reporting for business owners."
+        }
+      ],
+      "closing": "Keep your accounting, taxation, and statutory financials synchronized under one expert roof.",
+      "disclosure": "Services requiring statutory certification, audit, regulated financial advice or professional representation are subject to applicable laws and must be undertaken by appropriately qualified and authorised professionals.",
+      "ctaLabel": "Discuss Your Accounting & Financial Requirements",
+      "faqs": [
+        {
+          "q": "Can you manage both GST/TDS filings and monthly bookkeeping together?",
+          "a": "Yes. We provide a bundled monthly retainership covering day-to-day voucher accounting, reconciliations, GST returns, and quarterly TDS filings."
+        },
+        {
+          "q": "Do you coordinate with statutory auditors and ROC filings?",
+          "a": "Yes, we prepare complete year-end audit schedules, trial balances, and statutory documentation for seamless audit sign-off."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "web-applications",
+      "title": "IT & Digital Solutions",
+      "heroHeadline": "Technology That Moves Business Forward.",
+      "navTitle": "IT & Digital Solutions",
+      "tagline": "Business Websites & Custom Internal Portals",
+      "summary": "Transform your business through digital innovation, technology adoption, software solutions and online brand development.",
+      "icon": "code",
+      "image": "/images/custom/real-digital.jpg",
+      "highlightStat": "Operations-First Engineering",
+      "intro": "Knownexa helps organisations adopt practical technology solutions, strengthen their digital presence and improve operational efficiency through digital transformation.",
+      "offerings": [
+        {
+          "title": "Website Design & Development",
+          "text": "Fast, responsive websites, e-commerce stores, educational portals, landing pages, and continuous maintenance.",
+          "spanFull": true,
+          "bullets": [
+            "Corporate websites",
+            "Business websites",
+            "E-commerce websites",
+            "Educational websites",
+            "Landing pages",
+            "Responsive web design",
+            "Website redesign",
+            "Website maintenance"
+          ]
+        },
+        {
+          "title": "Software Development",
+          "text": "Custom software, web and mobile applications, employee portals, customer portals, and integrations.",
+          "bullets": [
+            "Custom business software",
+            "Web applications",
+            "Mobile application development",
+            "Business management applications",
+            "Employee management applications",
+            "Customer portals",
+            "Software integration"
+          ]
+        },
+        {
+          "title": "Business Management Solutions",
+          "text": "HRMS, payroll, attendance systems, CRM, ERP implementation support, inventory systems, and dashboards.",
+          "bullets": [
+            "HRMS solutions",
+            "Payroll software",
+            "Attendance management systems",
+            "CRM solutions",
+            "ERP implementation support",
+            "Inventory management solutions",
+            "Management dashboards"
+          ]
+        },
+        {
+          "title": "Digital Marketing",
+          "text": "SEO, social media management, paid search, content marketing, lead generation, and campaign analytics.",
+          "bullets": [
+            "Search engine optimisation",
+            "Social media management",
+            "Search engine marketing",
+            "Content marketing",
+            "Digital advertising",
+            "Online lead generation",
+            "Campaign performance reporting"
+          ]
+        },
+        {
+          "title": "Branding & Creative Solutions",
+          "text": "Brand identity, logo design, corporate presentations, company profiles, and marketing creatives.",
+          "bullets": [
+            "Brand identity development",
+            "Logo designing",
+            "Corporate presentation designing",
+            "Company profile designing",
+            "Marketing collateral",
+            "Social media creatives",
+            "Digital content development"
+          ]
+        },
+        {
+          "title": "IT Consulting & Support",
+          "text": "Technology assessment, infrastructure coordination, application support, and digital process improvement.",
+          "bullets": [
+            "Technology requirement assessment",
+            "IT infrastructure coordination",
+            "Software implementation",
+            "Application maintenance",
+            "Technology integration",
+            "Digital process improvement"
+          ]
+        },
+        {
+          "title": "Business Automation",
+          "text": "Workflow automation, digital documentation, automated reporting, and end-to-end process digitisation.",
+          "bullets": [
+            "Workflow automation",
+            "Digital documentation",
+            "Employee process automation",
+            "Customer management automation",
+            "Automated reporting",
+            "Business process digitisation"
+          ]
+        }
+      ],
+      "deliveryProcessTitle": "Project Delivery Process",
+      "deliveryProcess": [
+        "Requirement Discovery",
+        "Solution Planning",
+        "Design & Development",
+        "Testing & Quality Review",
+        "Implementation & Deployment",
+        "Maintenance & Support"
+      ],
+      "whyChoose": [
+        {
+          "title": "Built Around Your Workflow",
+          "text": "We map your real operational steps first so your software eliminates manual spreadsheets."
+        },
+        {
+          "title": "One Partner for Ops & Tech",
+          "text": "The same team that understands HR and compliance builds the digital tools that run them."
+        }
+      ],
+      "closing": "Tell us the workflow bottleneck or digital goal you want to solve, and we will architect the cleanest build.",
+      "ctaLabel": "Discuss Your Digital Project",
+      "faqs": [
+        {
+          "q": "Can you build custom HR or attendance portals?",
+          "a": "Yes, we build tailored employee portals, onboarding trackers, and operational dashboards integrated with your workflow."
+        },
+        {
+          "q": "Do you provide post-launch support and hosting maintenance?",
+          "a": "Yes, we offer ongoing maintenance plans covering security updates, backups, and feature enhancements."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "business-management-consulting",
+      "title": "Business & Management Consulting",
+      "heroHeadline": "Strategic Thinking. Practical Solutions. Sustainable Growth.",
+      "navTitle": "Business & Management Consulting",
+      "tagline": "Operating Models, SOPs & Growth Advisory",
+      "summary": "Develop effective strategies, improve business processes and build sustainable organisational capabilities.",
+      "icon": "briefcase",
+      "image": "/images/custom/about-office.png",
+      "highlightStat": "Executive Strategy & SOPs",
+      "intro": "Knownexa provides business and management consulting solutions designed to strengthen organisational capabilities, improve operational efficiency and support business growth.",
+      "offerings": [
+        {
+          "title": "Startup & Business Setup Consulting",
+          "text": "Structured concept validation, business model planning, launch roadmaps, initial staffing, and compliance setup.",
+          "spanFull": true,
+          "bullets": [
+            "Business concept assessment",
+            "Business model development",
+            "Business establishment roadmap",
+            "Registration coordination",
+            "Operational framework",
+            "Initial workforce planning",
+            "Financial process setup",
+            "Compliance planning"
+          ]
+        },
+        {
+          "title": "Business Strategy & Growth Consulting",
+          "text": "Strategic planning, market and feasibility assessments, expansion roadmaps, and competitive performance reviews.",
+          "bullets": [
+            "Strategic business planning",
+            "Market assessment",
+            "Business expansion planning",
+            "Growth strategy development",
+            "Business feasibility assessment",
+            "Competitive analysis",
+            "Business performance review"
+          ]
+        },
+        {
+          "title": "HR & Organisational Consulting",
+          "text": "HR department setup, organisation structures, HR policies, handbooks, role descriptions, and compensation models.",
+          "bullets": [
+            "HR department setup",
+            "Organisation structure development",
+            "HR policy development",
+            "Employee handbook preparation",
+            "Job description development",
+            "Compensation structuring",
+            "Performance management systems",
+            "Workforce planning"
+          ]
+        },
+        {
+          "title": "Business Process Management",
+          "text": "Process mapping, SOP development, workflow standardisation, documentation frameworks, and internal controls.",
+          "bullets": [
+            "Existing process assessment",
+            "Business process mapping",
+            "SOP development",
+            "Process standardisation",
+            "Workflow improvement",
+            "Documentation framework",
+            "Internal control development"
+          ]
+        },
+        {
+          "title": "Operations Management Consulting",
+          "text": "Operational efficiency reviews, resource utilisation, cost optimisation, vendor management, and quality support.",
+          "bullets": [
+            "Operational efficiency assessment",
+            "Resource utilisation",
+            "Productivity improvement",
+            "Cost optimisation",
+            "Vendor management",
+            "Operational reporting",
+            "Quality management support"
+          ]
+        },
+        {
+          "title": "Performance & Management Systems",
+          "text": "KPI and KRA frameworks, departmental scorecards, management dashboards, and structured review cycles.",
+          "bullets": [
+            "KPI development",
+            "KRA development",
+            "Departmental performance framework",
+            "Management reporting systems",
+            "Performance dashboards",
+            "Review and monitoring processes"
+          ]
+        },
+        {
+          "title": "Business Transformation",
+          "text": "Organisational restructuring, process transformation, technology adoption, change management, and scalability planning.",
+          "bullets": [
+            "Organisational restructuring support",
+            "Process transformation",
+            "Technology adoption",
+            "Change management",
+            "Business scalability planning",
+            "Continuous improvement framework"
+          ]
+        }
+      ],
+      "deliveryProcessTitle": "Our Consulting Framework",
+      "deliveryProcess": [
+        "Diagnose — Understand existing business challenges.",
+        "Analyse — Identify root causes and improvement opportunities.",
+        "Strategise — Develop a practical business improvement roadmap.",
+        "Implement — Support implementation of agreed solutions.",
+        "Evaluate — Review outcomes and identify further improvements."
+      ],
+      "whyChoose": [
+        {
+          "title": "Practical Execution Over Slide Decks",
+          "text": "We stay with your management team to implement SOPs, governance trackers, and measurable KPIs."
+        },
+        {
+          "title": "Cross-Functional Domain Depth",
+          "text": "Advisory grounded in real-world staffing, finance, tax, IT, and Indian labour compliance realities."
+        }
+      ],
+      "closing": "Turn strategic intent into disciplined execution with Knownexa Business & Management Consulting.",
+      "ctaLabel": "Schedule a Business Consultation",
+      "faqs": [
+        {
+          "q": "What types of organizations engage Knownexa for management consulting?",
+          "a": "Fast-growing MSMEs, manufacturing groups, multi-city retail/service brands, and founders institutionalizing operations before scale."
+        },
+        {
+          "q": "How long does a typical SOP and process consulting engagement take?",
+          "a": "A focused diagnostic and SOP rollout typically spans 4 to 8 weeks depending on department scope and locations."
+        }
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Sales Executive",
+      "location": "Delhi NCR / Noida",
+      "salary": "₹25,000 – ₹35,000 PM",
+      "jobType": "Full Time",
+      "department": "Business Development",
+      "highlights": [
+        "B2B client acquisition for staffing, payroll & compliance services",
+        "Lead qualification, corporate meetings & proposal follow-ups",
+        "Strong communication skills in English & Hindi"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "HR Trainee",
+      "location": "Delhi NCR / Noida",
+      "salary": "₹10,000 – ₹15,000 PM",
+      "jobType": "Full Time",
+      "department": "Human Resources",
+      "highlights": [
+        "Hands-on exposure to recruitment, onboarding & employee records",
+        "Support monthly attendance, PF/ESIC & payroll coordination",
+        "Ideal for MBA/PGDM HR freshers and practical HR graduates"
+      ]
+    }
+  ],
+  "team": [
+    {
+      "id": 1,
+      "name": "Dev Raina",
+      "role": "Managing Director",
+      "department": "Executive Leadership",
+      "photo": "/images/team/dev-raina.png"
+    },
+    {
+      "id": 9,
+      "name": "Anurag Subba",
+      "role": "President",
+      "department": "Executive Leadership",
+      "photo": "/images/team/anurag-subba.png"
+    },
+    {
+      "id": 3,
+      "name": "Mukul Mahik",
+      "role": "Head – HR & Operations",
+      "department": "HR & Delivery",
+      "photo": "/images/team/mukul-mahik.png"
+    },
+    {
+      "id": 10,
+      "name": "Devender Kumar",
+      "role": "Head – Digital Marketing & Business Development",
+      "department": "Growth & Digital",
+      "photo": "/images/team/devender-kumar.png"
+    },
+    {
+      "id": 4,
+      "name": "Manisha Rajpoot",
+      "role": "Head – Accounts & Finance",
+      "department": "Finance & Statutory",
+      "photo": "/images/team/manisha-rajpoot.png"
+    },
+    {
+      "id": 5,
+      "name": "Apoorv Rajpoot",
+      "role": "Head – Campus & Business Consulting",
+      "department": "Campus & Advisory",
+      "photo": "/images/team/apoorv-rajpoot.png"
+    },
+    {
+      "id": 6,
+      "name": "Shweta Gupta",
+      "role": "Head – Corporate Relations",
+      "department": "Client Partnerships",
+      "photo": "/images/team/shweta-gupta.png"
+    },
+    {
+      "id": 7,
+      "name": "Mohd Shahjahan",
+      "role": "Head – Marketing & Operations",
+      "department": "Operations",
+      "photo": "/images/team/mohd-shahjahan.png"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Praveen Dhankhar",
+      "role": "Head – HR & Admin",
+      "tag": "Staffing Solutions",
+      "rating": 5,
+      "quote": "Thanks to their expert staffing solutions, we have been able to fill key positions with top talent that aligns with our company culture. The recruitment process is smooth and efficient, saving us valuable time and resources."
+    },
+    {
+      "id": 2,
+      "name": "Menan",
+      "role": "Manager – Admin",
+      "tag": "Facility Management",
+      "rating": 5,
+      "quote": "The facility manpower services have significantly streamlined our operations. The staff provided are reliable, hardworking, and always ready to meet our operational needs."
+    },
+    {
+      "id": 3,
+      "name": "Mohan",
+      "role": "Manager – CRM",
+      "tag": "Campus Placement",
+      "rating": 5,
+      "quote": "Their campus placement program connected us with some of the brightest young talent. It is a great way to bring in motivated, skilled individuals eager to grow with our organization."
+    },
+    {
+      "id": 4,
+      "name": "Manisha",
+      "role": "HR Trainee (Placed Candidate)",
+      "tag": "HR Training & Placement",
+      "rating": 5,
+      "quote": "The HR training program was incredibly beneficial to my career. It covered practical HR operations I now use daily, and their placement service helped me secure a fantastic role in a leading company."
+    }
+  ],
+  "statutoryTimeline": [
+    {
+      "day": "1st",
+      "title": "Payroll & Payslips Processed",
+      "detail": "Attendance sync, CTC calculation & bank advice",
+      "status": "Completed"
+    },
+    {
+      "day": "15th",
+      "title": "EPF & ESIC Challans Filed",
+      "detail": "ECR generation, UAN validation & receipts",
+      "status": "On Schedule"
+    },
+    {
+      "day": "15th",
+      "title": "PT & TDS Compliance Paid",
+      "detail": "State-wise Professional Tax & Form 24Q readiness",
+      "status": "Verified"
+    },
+    {
+      "day": "30th",
+      "title": "Labour Registers Updated",
+      "detail": "CLRA, wage, muster roll & overtime registers",
+      "status": "Audit-Ready"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+import { INestApplication, VersioningType } from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
+import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
+import express, { type Express } from 'express';
+import helmet from 'helmet';
+import { HttpExceptionFilter } from './common/filters/http-exception.filter.js';
+
+export function configureApp(app: INestApplication): { port: number } {
+  const configService = app.get(ConfigService);
+  const port = configService.get<number>('PORT', 4100);
+  const nodeEnv = configService.get<string>('NODE_ENV', 'development');
+  const corsOrigin = configService.get<string>(
+    'CORS_ORIGIN',
+    'http://localhost:5173,http://localhost:5174,http://localhost:3000',
+  );
+  const enableSwagger =
+    configService.get<string>('ENABLE_SWAGGER') === 'true' ||
+    nodeEnv !== 'production';
+
+  const httpAdapter = app.getHttpAdapter();
+  const expressInstance = httpAdapter.getInstance() as Express | undefined;
+  if (expressInstance && typeof expressInstance.disable === 'function') {
+    expressInstance.disable('x-powered-by');
+  }
+
+  app.use(
+    helmet({
+      contentSecurityPolicy: enableSwagger ? false : undefined,
+    }),
+  );
+  app.use(express.json({ limit: '10mb' }));
+  app.use(express.urlencoded({ extended: true, limit: '10mb' }));
+
+  const allowedOrigins = corsOrigin
+    .split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean);
+
+  app.enableCors({
+    origin(
+      origin: string | undefined,
+      callback: (err: Error | null, allow?: boolean) => void,
+    ) {
+      if (!origin) {
+        callback(null, true);
+        return;
+      }
+      if (allowedOrigins.includes(origin)) {
+        callback(null, true);
+        return;
+      }
+      if (
+        nodeEnv !== 'production' &&
+        /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(origin)
+      ) {
+        callback(null, true);
+        return;
+      }
+      callback(new Error(`Origin ${origin} not allowed by CORS`));
+    },
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
+  });
+
+  app.setGlobalPrefix('api');
+  app.enableVersioning({
+    type: VersioningType.URI,
+    defaultVersion: '1',
+  });
+
+  app.useGlobalFilters(new HttpExceptionFilter());
+
+  if (enableSwagger) {
+    const swaggerConfig = new DocumentBuilder()
+      .setTitle('Knownexa Backend API')
+      .setDescription(
+        'REST API for Knownexa Management Private Limited — public website bootstrap, lead capture, job applications, and JWT-protected Admin CMS console.',
+      )
+      .setVersion('1.0.0')
+      .addBearerAuth()
+      .build();
+    const document = SwaggerModule.createDocument(app, swaggerConfig);
+    SwaggerModule.setup('api/docs', app, document, {
+      jsonDocumentUrl: 'api/docs.json',
+    });
+  }
+
+  return { port };
+}
