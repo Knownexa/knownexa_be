@@ -27,7 +27,7 @@ export const envSchema = z.object({
   PORT: z.coerce.number().int().positive().default(4100),
   CORS_ORIGIN: z
     .string()
-    .default('http://localhost:5173,http://localhost:5174,http://localhost:3000'),
+    .default('http://localhost:5173,http://localhost:5174,http://localhost:3000,https://knownexa.com,https://www.knownexa.com'),
   DATABASE_URL: z.string().min(1, 'DATABASE_URL is required'),
   JWT_SECRET: z
     .string()
