@@ -216,7 +216,14 @@ export async function ensureAdminSeeded(
     .trim()
     .toLowerCase();
   const password =
-    options.password || process.env.SEED_ADMIN_PASSWORD || 'Knownexa@2026';
+    options.password ||
+    process.env.SEED_ADMIN_PASSWORD ||
+    (process.env.NODE_ENV === 'production' ? undefined : 'Knownexa@2026');
+  if (!password) {
+    throw new Error(
+      'SEED_ADMIN_PASSWORD must be explicitly configured in production.',
+    );
+  }
   const name =
     options.name || process.env.SEED_ADMIN_NAME || 'Knownexa Super Admin';
 

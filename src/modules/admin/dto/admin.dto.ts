@@ -1,4 +1,9 @@
 import { z } from 'zod';
+import {
+  isSafeAssetUrl,
+  isSafeResumeFilename,
+  isValidResumeDataUrl,
+} from '../../../common/utils/upload-validation.js';
 
 export const inquiryStatusSchema = z.enum([
   'NEW',
@@ -39,8 +44,23 @@ export type PatchInquiryInput = z.infer<typeof patchInquirySchema>;
 
 export const patchApplicationSchema = z.object({
   status: applicationStatusSchema.optional(),
-  resumeName: z.string().trim().min(1).max(200).optional(),
-  resumeData: z.string().max(7_500_000).nullable().optional(),
+  resumeName: z
+    .string()
+    .trim()
+    .min(1)
+    .max(200)
+    .refine((name) => isSafeResumeFilename(name, true), {
+      message: 'Invalid resume filename or unsupported extension.',
+    })
+    .optional(),
+  resumeData: z
+    .string()
+    .max(7_500_000)
+    .refine((val) => isValidResumeDataUrl(val, { allowImages: true }), {
+      message: 'Invalid or unsupported resume file payload.',
+    })
+    .nullable()
+    .optional(),
   resumeSize: z.number().int().nonnegative().nullable().optional(),
 });
 
@@ -61,7 +81,7 @@ export const saveJobsPayloadSchema = z.preprocess(
     val && typeof val === 'object' && !Array.isArray(val) && 'jobs' in val
       ? (val as { jobs: unknown }).jobs
       : val,
-  z.array(jobSchema),
+  z.array(jobSchema).max(200),
 );
 
 export type JobInput = z.infer<typeof jobSchema>;
@@ -71,7 +91,11 @@ export const teamMemberSchema = z.object({
   name: z.string().trim().min(1),
   role: z.string().trim().min(1),
   department: z.string().trim().min(1),
-  photo: z.string().trim().min(1),
+  photo: z
+    .string()
+    .trim()
+    .min(1)
+    .refine(isSafeAssetUrl, { message: 'Invalid team member photo URL' }),
 });
 
 export const saveTeamPayloadSchema = z.preprocess(
@@ -79,7 +103,7 @@ export const saveTeamPayloadSchema = z.preprocess(
     val && typeof val === 'object' && !Array.isArray(val) && 'team' in val
       ? (val as { team: unknown }).team
       : val,
-  z.array(teamMemberSchema),
+  z.array(teamMemberSchema).max(200),
 );
 
 export type TeamMemberInput = z.infer<typeof teamMemberSchema>;
@@ -135,7 +159,11 @@ export const serviceSchema = z.object({
   tagline: z.string().trim().min(1),
   summary: z.string().trim().min(1),
   icon: z.string().trim().min(1),
-  image: z.string().trim().min(1),
+  image: z
+    .string()
+    .trim()
+    .min(1)
+    .refine(isSafeAssetUrl, { message: 'Invalid service image URL' }),
   highlightStat: z.string().trim().min(1),
   intro: z.string().trim().min(1),
   offerings: z.array(z.unknown()),

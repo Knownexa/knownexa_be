@@ -271,6 +271,21 @@ export class MailService {
     ].join('\n');
 
     const usingRealSmtp = this.hasRealSmtp();
+    const isProd =
+      this.configService.get<string>('NODE_ENV', 'development') === 'production';
+
+    if (!usingRealSmtp && isProd) {
+      this.logger.warn(
+        `SMTP is not configured in production; skipped email notification for ${payload.applicantEmail}.`,
+      );
+      return {
+        sent: false,
+        mode: 'log',
+        recipient: payload.applicantEmail,
+        subject: copy.subject,
+        error: 'SMTP is not configured in production.',
+      };
+    }
 
     try {
       const transporter = usingRealSmtp

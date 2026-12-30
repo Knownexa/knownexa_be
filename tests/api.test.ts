@@ -188,6 +188,36 @@ describe('Knownexa NestJS Backend API Integration', () => {
     expect(delInq.body.deleted).toBe(true);
   });
 
+  it('rejects malicious resume payloads and unsafe filenames on POST /api/v1/applications', async () => {
+    const htmlBase64 = Buffer.from('<script>alert(1)</script>').toString(
+      'base64',
+    );
+    const badMimeRes = await request(app.getHttpServer())
+      .post('/api/v1/applications')
+      .send({
+        jobId: 1,
+        jobTitle: 'Sales Executive',
+        applicantName: 'Security Test',
+        applicantPhone: '+91 98222 11111',
+        applicantEmail: 'sec@example.com',
+        resumeName: 'resume.pdf',
+        resumeData: `data:text/html;base64,${htmlBase64}`,
+      });
+    expect(badMimeRes.status).toBe(400);
+
+    const badExtRes = await request(app.getHttpServer())
+      .post('/api/v1/applications')
+      .send({
+        jobId: 1,
+        jobTitle: 'Sales Executive',
+        applicantName: 'Security Test',
+        applicantPhone: '+91 98222 11111',
+        applicantEmail: 'sec@example.com',
+        resumeName: '../../evil.html',
+      });
+    expect(badExtRes.status).toBe(400);
+  });
+
   it('serves Swagger OpenAPI spec at /api/docs.json', async () => {
     const res = await request(app.getHttpServer()).get('/api/docs.json');
     expect(res.status).toBe(200);
