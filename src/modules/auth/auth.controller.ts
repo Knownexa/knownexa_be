@@ -6,6 +6,7 @@ import {
   HttpStatus,
   Inject,
   Post,
+  UseGuards,
 } from '@nestjs/common';
 import {
   ApiBearerAuth,
@@ -19,6 +20,10 @@ import {
   type AuthenticatedAdmin,
 } from '../../common/decorators/current-admin.decorator.js';
 import { Public } from '../../common/decorators/public.decorator.js';
+import {
+  RateLimit,
+  RateLimitGuard,
+} from '../../common/guards/rate-limit.guard.js';
 import { ZodValidationPipe } from '../../common/pipes/zod-validation.pipe.js';
 import { AuthService } from './auth.service.js';
 import { LoginDto, loginSchema, type LoginInput } from './dto/login.dto.js';
@@ -30,6 +35,8 @@ export class AuthController {
 
   @Public()
   @Post('login')
+  @UseGuards(RateLimitGuard)
+  @RateLimit({ limit: 10, ttlMs: 15 * 60 * 1000 })
   @HttpCode(HttpStatus.OK)
   @ApiOperation({ summary: 'Admin login with email and password' })
   @ApiBody({ type: LoginDto })

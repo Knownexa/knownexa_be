@@ -1,4 +1,10 @@
-import { Inject, Injectable, NotFoundException } from '@nestjs/common';
+import {
+  ForbiddenException,
+  Inject,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+import { ConfigService } from '@nestjs/config';
 import type { Prisma } from '@prisma/client';
 import { PrismaService } from '../../database/prisma/prisma.service.js';
 import {
@@ -27,6 +33,7 @@ export class AdminService {
   constructor(
     @Inject(PrismaService) private readonly prisma: PrismaService,
     @Inject(MailService) private readonly mailService: MailService,
+    @Inject(ConfigService) private readonly configService: ConfigService,
   ) {}
 
   getBootstrap() {
@@ -212,6 +219,14 @@ export class AdminService {
   }
 
   async resetDefaults() {
+    const nodeEnv = this.configService.get<string>('NODE_ENV', 'development');
+    const allowReset =
+      this.configService.get<string>('ALLOW_ADMIN_RESET', 'false') === 'true';
+    if (nodeEnv === 'production' && !allowReset) {
+      throw new ForbiddenException(
+        'Resetting catalog and live records is disabled in production.',
+      );
+    }
     await resetCatalogAndSampleData(this.prisma);
     return getAdminBootstrap(this.prisma);
   }

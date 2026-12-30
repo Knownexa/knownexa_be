@@ -25,11 +25,16 @@ export class HealthController {
       };
     } catch (err) {
       res.status(HttpStatus.SERVICE_UNAVAILABLE);
+      const isProd = process.env.NODE_ENV === 'production';
       return {
         status: 'degraded',
         service: 'knownexa_BE',
         db: 'disconnected',
-        error: err instanceof Error ? err.message : 'Database check failed',
+        error: isProd
+          ? 'Database connection unavailable'
+          : err instanceof Error
+            ? err.message
+            : 'Database check failed',
       };
     }
   }

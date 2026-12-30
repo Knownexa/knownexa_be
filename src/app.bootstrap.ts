@@ -22,7 +22,9 @@ export function configureApp(app: INestApplication): { port: number } {
   const nodeEnv = configService.get<string>('NODE_ENV', 'development');
   const corsOrigin = configService.get<string>(
     'CORS_ORIGIN',
-    'http://localhost:5173,http://localhost:5174,http://localhost:3000,https://knownexa.com,https://www.knownexa.com',
+    nodeEnv === 'production'
+      ? 'https://knownexa.com,https://www.knownexa.com'
+      : 'http://localhost:5173,http://localhost:5174,http://localhost:3000,https://knownexa.com,https://www.knownexa.com',
   );
   const enableSwagger =
     configService.get<string>('ENABLE_SWAGGER') === 'true' ||
@@ -30,6 +32,14 @@ export function configureApp(app: INestApplication): { port: number } {
 
   const httpAdapter = app.getHttpAdapter();
   const expressInstance = httpAdapter.getInstance() as Express | undefined;
+  if (
+    expressInstance &&
+    typeof expressInstance.set === 'function' &&
+    (process.env.VERCEL === '1' ||
+      configService.get<string>('TRUST_PROXY') === 'true')
+  ) {
+    expressInstance.set('trust proxy', 1);
+  }
   if (expressInstance && typeof expressInstance.disable === 'function') {
     expressInstance.disable('x-powered-by');
   }
@@ -51,8 +61,8 @@ export function configureApp(app: INestApplication): { port: number } {
       contentSecurityPolicy: enableSwagger ? false : undefined,
     }),
   );
-  app.use(express.json({ limit: '10mb' }));
-  app.use(express.urlencoded({ extended: true, limit: '10mb' }));
+  app.use(express.json({ limit: '8mb' }));
+  app.use(express.urlencoded({ extended: true, limit: '8mb' }));
 
   const allowedOrigins = [
     ...corsOrigin

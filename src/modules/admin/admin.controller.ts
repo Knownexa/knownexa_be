@@ -10,6 +10,7 @@ import {
   Patch,
   Post,
   Put,
+  UseGuards,
 } from '@nestjs/common';
 import {
   ApiBearerAuth,
@@ -17,6 +18,7 @@ import {
   ApiResponse,
   ApiTags,
 } from '@nestjs/swagger';
+import { AdminRoleGuard } from '../../common/guards/admin-role.guard.js';
 import { ZodValidationPipe } from '../../common/pipes/zod-validation.pipe.js';
 import { AdminService } from './admin.service.js';
 import {
@@ -42,6 +44,7 @@ import {
 
 @ApiTags('Admin')
 @ApiBearerAuth()
+@UseGuards(AdminRoleGuard)
 @Controller('admin')
 export class AdminController {
   constructor(

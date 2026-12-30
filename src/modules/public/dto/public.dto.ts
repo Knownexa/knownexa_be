@@ -1,5 +1,9 @@
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
 import { z } from 'zod';
+import {
+  isSafeResumeFilename,
+  isValidResumeDataUrl,
+} from '../../../common/utils/upload-validation.js';
 
 export const createInquirySchema = z.object({
   name: z.string().trim().min(2, 'Name is required').max(120),
@@ -54,10 +58,22 @@ export const createApplicationSchema = z.object({
   applicantName: z.string().trim().min(2, 'Applicant name is required').max(120),
   applicantPhone: z.string().trim().min(6, 'Phone number is required').max(40),
   applicantEmail: z.string().trim().email('Valid email is required'),
-  resumeName: z.string().trim().min(1).max(200).optional().default('Resume.pdf'),
+  resumeName: z
+    .string()
+    .trim()
+    .min(1)
+    .max(200)
+    .refine((name) => isSafeResumeFilename(name, false), {
+      message: 'Resume filename must have a valid .pdf, .doc, or .docx extension.',
+    })
+    .optional()
+    .default('Resume.pdf'),
   resumeData: z
     .string()
     .max(7_500_000, 'Resume file is too large (max 5 MB)')
+    .refine((val) => isValidResumeDataUrl(val, { allowImages: false }), {
+      message: 'Invalid or unsupported resume file payload (PDF, DOC, or DOCX only).',
+    })
     .nullable()
     .optional(),
   resumeSize: z.number().int().nonnegative().nullable().optional(),
