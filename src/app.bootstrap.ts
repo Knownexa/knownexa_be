@@ -22,7 +22,7 @@ export function configureApp(app: INestApplication): { port: number } {
   const nodeEnv = configService.get<string>('NODE_ENV', 'development');
   const corsOrigin = configService.get<string>(
     'CORS_ORIGIN',
-    'http://localhost:5173,http://localhost:5174,http://localhost:3000',
+    'http://localhost:5173,http://localhost:5174,http://localhost:3000,https://knownexa.com,https://www.knownexa.com',
   );
   const enableSwagger =
     configService.get<string>('ENABLE_SWAGGER') === 'true' ||
@@ -54,10 +54,14 @@ export function configureApp(app: INestApplication): { port: number } {
   app.use(express.json({ limit: '10mb' }));
   app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
-  const allowedOrigins = corsOrigin
-    .split(',')
-    .map((origin) => origin.trim())
-    .filter(Boolean);
+  const allowedOrigins = [
+    ...corsOrigin
+      .split(',')
+      .map((origin) => origin.trim())
+      .filter(Boolean),
+    'https://knownexa.com',
+    'https://www.knownexa.com',
+  ];
 
   app.enableCors({
     origin(
